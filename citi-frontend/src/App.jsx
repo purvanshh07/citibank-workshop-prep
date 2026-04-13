@@ -6,7 +6,7 @@ export default function App() {
   const [formData, setFormData] = useState({ customerName: '', amount: '' });
 
   // The URL of your local Python server
-  const API_URL = "http://localhost:8000"; 
+  const API_URL = "https://citibank-workshop-prep.onrender.com"; 
 
   // 1. GET Request: Fetch data when the page loads
   const fetchTransactions = async () => {
